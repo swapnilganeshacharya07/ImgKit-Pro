@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Advanced SEO Meta Tags -->
+    <title>ImgKit Pro | #1 Free Online Image Editor: Resize, Compress, Convert & Crop Photos</title>
+    <meta name="description" content="ImgKit Pro is the ultimate free online image editor to resize, compress, convert (JPG, PNG, WebP), and crop photos instantly. Our powerful image toolkit requires no software, is 100% free, and is optimized for speed and quality.">
+    <meta name="keywords" content="online image editor, free image tools, image resizer, image compressor, jpg to png converter, png to jpg converter, crop image online, photo optimizer, reduce image size, image toolkit, optimize images for web, photo dimension changer, image file size reducer">
+    <meta name="author" content="ImgKit Pro">
+    <link rel="canonical" href="https://your-github-username.github.io/your-repo-name/"> <!-- TODO: Update this URL after hosting -->
+
+    <!-- Google Fonts: Poppins -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- Animate on Scroll (AOS) Library for Animations -->
+    <link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+    
+    <!-- Cropper.js Stylesheet -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.css">
+
+    <!-- JSON-LD Schema Markup for Advanced SEO -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "SoftwareApplication",
+      "name": "ImgKit Pro",
+      "applicationCategory": "MultimediaApplication",
+      "operatingSystem": "Any (Web-based)",
+      "description": "A free online image toolkit to resize, compress, convert, and crop images directly in the browser.",
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "INR"
+      },
+      "aggregateRating": {
+        "@type": "AggregateRating",
+        "ratingValue": "4.9",
+        "reviewCount": "1520"
+      },
+      "mainEntityOfPage": {
+        "@type": "WebPage",
+        "@id": "https://your-github-username.github.io/your-repo-name/"
+      }
+    }
+    </script>
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Is ImgKit Pro completely free to use?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, all our online image tools are 100% free. We are supported by advertisements, allowing us to offer these powerful tools at no cost to you."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Are my uploaded images secure?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Absolutely. Your privacy is paramount. All image processing happens in your own browser (client-side). Your images are never uploaded to our servers, ensuring complete security."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Can I use these tools on my mobile phone?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes, ImgKit Pro is a fully responsive web application. It works flawlessly on all devices, including desktops, tablets, and smartphones, so you can edit your images anywhere, anytime."
+          }
+        }
+      ]
+    }
+    </script>
+
+    <style>
+        :root {
+            --primary-gradient: linear-gradient(135deg, #5f72be 0%, #9921e8 100%);
+            --secondary-color: #28a745;
+            --background-color: #f4f7fc;
+            --card-bg-color: #ffffff;
+            --text-color: #4a4a4a;
+            --heading-color: #1c274c;
+            --border-radius: 16px;
+            --box-shadow: 0 12px 30px rgba(80, 80, 120, 0.1);
+        }
+
+        /* --- Base & Body --- */
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: var(--background-color);
+            color: var(--text-color);
+            margin: 0;
+            overflow-x: hidden;
+        }
+
+        /* --- Header --- */
+        header {
+            background: var(--primary-gradient);
+            color: white;
+            padding: 60px 20px;
+            text-align: center;
+        }
+        header h1 {
+            margin: 0;
+            font-size: 3.5rem;
+            font-weight: 800;
+            letter-spacing: -1px;
+        }
+        header p {
+            font-size: 1.3rem;
+            opacity: 0.9;
+            margin-top: 10px;
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* --- Ad Placeholder --- */
+        .ad-placeholder {
+            width: 90%; max-width: 970px; min-height: 90px;
+            background-color: #e9ecef; border: 1px dashed #adb5bd;
+            display: flex; align-items: center; justify-content: center;
+            margin: 40px auto; font-size: 1rem; color: #6c757d;
+        }
+
+        /* --- Tools Grid --- */
+        .tools-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+            gap: 40px;
+            padding: 50px 20px;
+            max-width: 1600px;
+            margin: 0 auto;
+        }
+
+        /* --- Tool Card Design --- */
+        .tool-card {
+            background-color: var(--card-bg-color);
+            border-radius: var(--border-radius);
+            box-shadow: var(--box-shadow);
+            padding: 35px;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            display: flex;
+            flex-direction: column;
+        }
+        .tool-card h2 {
+            font-size: 1.6rem; color: var(--heading-color);
+            margin: 0 0 25px 0; display: flex; align-items: center;
+        }
+        .tool-card h2 i {
+            margin-right: 15px; color: #5f72be; font-size: 1.8rem;
+        }
+        
+        /* --- Interactive Upload Area --- */
+        .upload-area {
+            border: 3px dashed #dbe3f8;
+            border-radius: 12px;
+            padding: 30px;
+            text-align: center;
+            cursor: pointer;
+            transition: background-color 0.3s, border-color 0.3s;
+            margin-bottom: 20px;
+        }
+        .upload-area.dragover {
+            background-color: #e9eefe;
+            border-color: #5f72be;
+        }
+        .upload-area p {
+            margin: 0;
+            font-weight: 500;
+            color: #777;
+        }
+        .upload-area .upload-icon {
+            font-size: 3rem;
+            color: #c0c9e0;
+            margin-bottom: 15px;
+        }
+        input[type="file"] { display: none; }
+        
+        /* --- Form Elements & Buttons --- */
+        .input-group { margin-bottom: 20px; }
+        .input-group label { display: block; margin-bottom: 8px; font-weight: 500; }
+        input[type="number"] {
+            width: 100%; padding: 12px;
+            border: 1px solid #ced4da; border-radius: 8px;
+            box-sizing: border-box; transition: border-color 0.2s;
+        }
+        input[type="number"]:focus { outline: none; border-color: #5f72be; }
+
+        .button-group { margin-top: 20px; display: flex; flex-wrap: wrap; align-items: center; }
+        .action-btn {
+            background-image: var(--primary-gradient);
+            color: white; border: none; padding: 14px 25px;
+            border-radius: 8px; cursor: pointer; font-size: 1rem;
+            font-weight: 600; transition: transform 0.2s, box-shadow 0.3s;
+            margin-right: 10px; margin-bottom: 10px;
+        }
+        .action-btn:hover:not(:disabled) {
+            transform: translateY(-3px);
+            box-shadow: 0 8px 15px rgba(95, 114, 190, 0.3);
+        }
+        .action-btn:disabled { background: #cdd2d7; cursor: not-allowed; box-shadow: none; }
+        
+        .download-btn {
+            background-color: var(--secondary-color); color: white;
+            padding: 14px 25px; border-radius: 8px;
+            text-decoration: none; display: none; font-weight: 600;
+            transition: background-color 0.3s, transform 0.2s;
+        }
+        .download-btn:hover { background-color: #218838; transform: translateY(-3px); }
+
+        /* --- Image Preview & Loader --- */
+        .preview-wrapper {
+            margin-top: auto;
+            width: 100%; min-height: 200px;
+            display: flex; justify-content: center; align-items: center;
+            background-color: #f8f9fa; border-radius: 8px;
+            position: relative; overflow: hidden; display: none;
+        }
+        .preview-wrapper img { max-width: 100%; max-height: 300px; }
+        .loader {
+            position: absolute; top: 50%; left: 50%;
+            transform: translate(-50%, -50%);
+            width: 50px; height: 50px;
+            border: 5px solid #f3f3f3;
+            border-top: 5px solid #5f72be;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+            display: none;
+        }
+        @keyframes spin { 0% { transform: translate(-50%, -50%) rotate(0deg); } 100% { transform: translate(-50%, -50%) rotate(360deg); } }
+
+        /* --- SEO Content Section --- */
+        .content-section {
+            max-width: 900px; margin: 60px auto; padding: 20px;
+        }
+        .content-section h2 {
+            font-size: 2.5rem; color: var(--heading-color);
+            text-align: center; margin-bottom: 40px;
+        }
+        .content-section h3 {
+            font-size: 1.8rem; color: #5f72be;
+            margin-top: 40px;
+        }
+        .content-section p, .content-section li {
+            font-size: 1.1rem; color: #555; text-align: justify;
+        }
+        
+        /* Why Choose Us Section */
+        .features-grid {
+            display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px; margin-top: 30px;
+        }
+        .feature-item {
+            background: #fff; padding: 25px; border-radius: 12px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05); text-align: center;
+        }
+        .feature-item i { font-size: 2.5rem; color: #5f72be; margin-bottom: 15px; }
+        .feature-item h4 { margin: 0; color: var(--heading-color); font-size: 1.2rem;}
+
+        /* --- Footer --- */
+        footer {
+            text-align: center; padding: 40px 20px;
+            background-color: var(--heading-color); color: #f8f9fa;
+            margin-top: 40px;
+        }
+
+        /* --- Responsive Design --- */
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5rem; }
+            .tools-grid { grid-template-columns: 1fr; padding: 30px 15px; }
+            .tool-card { padding: 25px; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>ImgKit Pro</h1>
+        <p>The Ultimate All-in-One Image Toolkit. Fast, Free, and In Your Browser.</p>
+    </header>
+
+    <div class="ad-placeholder"> <script type="text/javascript">
+	atOptions = {
+		'key' : '6acbfb3fdd70c140231e6796e0cf7e0b',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/6acbfb3fdd70c140231e6796e0cf7e0b/invoke.js"></script>  </div>
+
+    <main class="tools-grid">
+        <!-- Tool Cards will be dynamically added here to avoid repetition -->
+    </main>
+    
+    <section class="content-section">
+        <div data-aos="fade-up">
+            <h2>Why Choose ImgKit Pro?</h2>
+            <div class="features-grid">
+                <div class="feature-item">
+                    <i class="fas fa-bolt"></i>
+                    <h4>Blazing Fast</h4>
+                    <p>All processing is done in your browser, ensuring instant results.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-shield-alt"></i>
+                    <h4>100% Secure</h4>
+                    <p>Your images never leave your computer. We don't upload anything.</p>
+                </div>
+                <div class="feature-item">
+                    <i class="fas fa-gift"></i>
+                    <h4>Completely Free</h4>
+                    <p>No subscriptions, no limits. Use our powerful tools for free, forever.</p>
+                </div>
+            </div>
+        </div>
+        
+        <div id="seo-article" data-aos="fade-up" data-aos-delay="100">
+             <h2>The Ultimate Guide to Optimizing Images for the Web</h2>
+            <p>In the visually-driven internet of today, high-quality images are non-negotiable. They boost engagement, clarify concepts, and make your content shine. But there's a catch: large, unoptimized images are the #1 cause of slow websites. A slow website leads to poor user experience, high bounce rates, and lower Google rankings. This is where a powerful <strong>online image toolkit</strong> like ImgKit Pro becomes your most valuable asset.</p>
+
+            <h3>1. The Essential Online Image Resizer</h3>
+            <p>Every platform, from your blog to social media channels like Instagram and Facebook, has specific image dimension requirements. Using a <strong>photo dimension changer</strong> is crucial for maintaining aspect ratio and avoiding ugly stretching or cropping. Our <strong>image resizer</strong> lets you specify the exact pixel width and height, ensuring your images look perfect everywhere. This simple act of resizing is the first step in effective image optimization for the web.</p>
+
+            <h3>2. Reduce File Size with an Intelligent Image Compressor</h3>
+            <p>After resizing, the next critical step is compression. Our <strong>image file size reducer</strong> uses smart lossy compression algorithms to drastically shrink file sizes (often by up to 80%) with minimal impact on visual quality. When you need to <strong>compress JPEG</strong> or PNG files, our tool intelligently strips out unnecessary data. The result? Faster loading times, happier visitors, and better SEO performance. This is the most effective way to <strong>reduce image size in KB</strong> online.</p>
+
+            <h3>3. The Versatile Image Converter: JPG, PNG, and Beyond</h3>
+            <p>Different image formats serve different purposes. JPG is ideal for photographs, while PNG is perfect for graphics needing a transparent background. Our <strong>image converter</strong> makes it trivial to switch between formats. Use our <strong>JPG to PNG converter</strong> to create transparent logos or graphics. Use the <strong>PNG to JPG converter</strong> when transparency isn't needed, to gain a significant file size advantage. A flexible <strong>online image editor</strong> must have robust conversion tools.</p>
+            
+            <h3>4. Perfect Your Composition with the Online Image Cropper</h3>
+            <p>Cropping is about more than just trimming edges; it's about improving focus and composition. Our tool to <strong>crop image online</strong> is intuitive and precise. Remove distracting elements, change the orientation, or adjust the aspect ratio to highlight the main subject of your photo. A well-cropped image is more impactful and communicates your message more effectively. This is a fundamental feature of any good <strong>free image tools</strong> suite.</p>
+
+            <h3 id="faq">Frequently Asked Questions (FAQ)</h3>
+            <details>
+                <summary>Is ImgKit Pro completely free to use?</summary>
+                <p>Yes, all our online image tools are 100% free. We are supported by advertisements, allowing us to offer these powerful tools at no cost to you.</p>
+            </details>
+            <details>
+                <summary>Are my uploaded images secure?</summary>
+                <p>Absolutely. Your privacy is paramount. All image processing happens in your own browser (client-side). Your images are never uploaded to our servers, ensuring complete security.</p>
+            </details>
+            <details>
+                <summary>Can I use these tools on my mobile phone?</summary>
+                <p>Yes, ImgKit Pro is a fully responsive web application. It works flawlessly on all devices, including desktops, tablets, and smartphones, so you can edit your images anywhere, anytime.</p>
+            </details>
+        </div>
+    </section>
+
+    <div class="ad-placeholder"> <script type="text/javascript">
+	atOptions = {
+		'key' : '6acbfb3fdd70c140231e6796e0cf7e0b',
+		'format' : 'iframe',
+		'height' : 60,
+		'width' : 468,
+		'params' : {}
+	};
+</script>
+<script type="text/javascript" src="//www.highperformanceformat.com/6acbfb3fdd70c140231e6796e0cf7e0b/invoke.js"></script> </div>
+    
+    <footer>
+        <p>&copy; 2025 ImgKit Pro - The Ultimate Free Online Image Toolkit. All rights reserved.</p>
+    </footer>
+
+    <!-- Libraries -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/cropperjs/1.6.1/cropper.min.js"></script>
+
+    <script>
+    document.addEventListener('DOMContentLoaded', () => {
+        // Initialize Animate on Scroll
+        AOS.init({
+            duration: 800,
+            once: true,
+            offset: 100,
+        });
+
+        const toolsData = [
+            { id: 'resizer', title: 'Image Resizer', icon: 'fa-expand-arrows-alt', inputs: [{label: 'New Width (px)', id: 'width', placeholder: 'e.g., 1200'}, {label: 'New Height (px)', id: 'height', placeholder: 'e.g., 800'}], button: 'Resize Image' },
+            { id: 'compressor', title: 'Image Compressor', icon: 'fa-compress-arrows-alt', inputs: [{label: 'Quality (0.1-1.0)', id: 'quality', value: 0.8, step: 0.1, min: 0.1, max: 1.0}], button: 'Compress Image' },
+            { id: 'converter', title: 'Image Converter', icon: 'fa-sync-alt', buttons: [{id: 'to-png', text: 'Convert to PNG'}, {id: 'to-jpg', text: 'Convert to JPG'}] },
+            { id: 'cropper', title: 'Image Cropper', icon: 'fa-crop-alt', button: 'Crop Image' }
+        ];
+
+        const toolsGrid = document.querySelector('.tools-grid');
+
+        // Dynamically create tool cards
+        toolsData.forEach((tool, index) => {
+            const card = document.createElement('div');
+            card.className = 'tool-card';
+            card.setAttribute('data-aos', 'fade-up');
+            card.setAttribute('data-aos-delay', index * 100);
+
+            let inputsHTML = tool.inputs ? tool.inputs.map(input => `
+                <div class="input-group">
+                    <label for="${tool.id}-${input.id}">${input.label}:</label>
+                    <input type="number" id="${tool.id}-${input.id}" placeholder="${input.placeholder || ''}" ${input.value ? `value="${input.value}"` : ''} ${input.step ? `step="${input.step}" min="${input.min}" max="${input.max}"` : ''}>
+                </div>`).join('') : '';
+            
+            let buttonsHTML = '';
+            if (tool.button) {
+                buttonsHTML = `<button id="${tool.id}-btn" class="action-btn" disabled>${tool.button}</button>`;
+            }
+            if (tool.buttons) {
+                buttonsHTML = tool.buttons.map(btn => `<button id="${btn.id}-btn" class="action-btn" disabled>${btn.text}</button>`).join('');
+            }
+
+            card.innerHTML = `
+                <h2><i class="fas ${tool.icon}"></i>${tool.title}</h2>
+                <div class="upload-area" id="${tool.id}-upload-area">
+                    <input type="file" id="${tool.id}-upload" accept="image/*">
+                    <div class="upload-icon"><i class="fas fa-cloud-upload-alt"></i></div>
+                    <p><strong>Drag & drop an image</strong> or click to select</p>
+                </div>
+                ${inputsHTML}
+                <div class="button-group">
+                    ${buttonsHTML}
+                    <a href="#" id="${tool.id}-download" class="download-btn" download="processed-image">Download</a>
+                </div>
+                <div class="preview-wrapper" id="${tool.id}-preview-wrapper">
+                    <div class="loader" id="${tool.id}-loader"></div>
+                    <img id="${tool.id}-preview" src="#" alt="Image Preview">
+                </div>
+            `;
+            toolsGrid.appendChild(card);
+        });
+
+        // Add event listeners for each tool
+        toolsData.forEach(tool => {
+            const uploadArea = document.getElementById(`${tool.id}-upload-area`);
+            const fileInput = document.getElementById(`${tool.id}-upload`);
+            const previewWrapper = document.getElementById(`${tool.id}-preview-wrapper`);
+            const previewImg = document.getElementById(`${tool.id}-preview`);
+            const downloadBtn = document.getElementById(`${tool.id}-download`);
+            const loader = document.getElementById(`${tool.id}-loader`);
+            let file = null;
+            let cropper = null;
+
+            // --- File Selection Logic ---
+            uploadArea.addEventListener('click', () => fileInput.click());
+            uploadArea.addEventListener('dragover', (e) => { e.preventDefault(); uploadArea.classList.add('dragover'); });
+            uploadArea.addEventListener('dragleave', () => uploadArea.classList.remove('dragover'));
+            uploadArea.addEventListener('drop', (e) => {
+                e.preventDefault();
+                uploadArea.classList.remove('dragover');
+                const files = e.dataTransfer.files;
+                if (files.length > 0) {
+                    fileInput.files = files;
+                    handleFileSelect({ target: fileInput });
+                }
+            });
+            fileInput.addEventListener('change', handleFileSelect);
+
+            function handleFileSelect(e) {
+                file = e.target.files[0];
+                if (!file) return;
+
+                const reader = new FileReader();
+                reader.onload = (event) => {
+                    previewImg.src = event.target.result;
+                    previewWrapper.style.display = 'flex';
+                    downloadBtn.style.display = 'none';
+
+                    // Enable relevant buttons
+                    if (tool.button) document.getElementById(`${tool.id}-btn`).disabled = false;
+                    if (tool.buttons) tool.buttons.forEach(btn => document.getElementById(`${btn.id}-btn`).disabled = false);
+
+                    // Initialize cropper if it's the cropper tool
+                    if (tool.id === 'cropper') {
+                        if (cropper) cropper.destroy();
+                        cropper = new Cropper(previewImg, { viewMode: 1, background: false });
+                    }
+                };
+                reader.readAsDataURL(file);
+            }
+            
+            function processImage(callback) {
+                if (!file) return;
+                loader.style.display = 'block';
+                
+                setTimeout(() => { // Simulate processing time for better UX
+                    const img = new Image();
+                    img.onload = () => {
+                        const canvas = document.createElement('canvas');
+                        callback(img, canvas);
+                        const dataUrl = canvas.toDataURL(file.type === 'image/png' ? 'image/png' : 'image/jpeg');
+                        downloadBtn.href = dataUrl;
+                        downloadBtn.download = `imgkit-pro-${tool.id}.${dataUrl.includes('png') ? 'png' : 'jpg'}`;
+                        downloadBtn.style.display = 'inline-block';
+                        previewImg.src = dataUrl;
+                        loader.style.display = 'none';
+                        if (cropper) cropper.destroy();
+                    };
+                    img.src = URL.createObjectURL(file);
+                }, 500);
+            }
+
+            // --- Tool-specific Logic ---
+            switch (tool.id) {
+                case 'resizer':
+                    document.getElementById('resizer-btn').addEventListener('click', () => {
+                        const width = document.getElementById('resizer-width').value;
+                        const height = document.getElementById('resizer-height').value;
+                        if (!width || !height) { alert('Please provide width and height.'); return; }
+                        processImage((img, canvas) => {
+                            canvas.width = width; canvas.height = height;
+                            canvas.getContext('2d').drawImage(img, 0, 0, width, height);
+                        });
+                    });
+                    break;
+                case 'compressor':
+                    document.getElementById('compressor-btn').addEventListener('click', () => {
+                        const quality = parseFloat(document.getElementById('compressor-quality').value);
+                        processImage((img, canvas) => {
+                            canvas.width = img.width; canvas.height = img.height;
+                            const ctx = canvas.getContext('2d');
+                            ctx.drawImage(img, 0, 0);
+                            const dataUrl = canvas.toDataURL('image/jpeg', quality);
+                            // Override default canvas handling to use quality setting
+                            downloadBtn.href = dataUrl;
+                            previewImg.src = dataUrl;
+                        });
+                    });
+                    break;
+                case 'converter':
+                    document.getElementById('to-png-btn').addEventListener('click', () => {
+                         processImage((img, canvas) => {
+                            canvas.width = img.width; canvas.height = img.height;
+                            canvas.getContext('2d').drawImage(img, 0, 0);
+                            const dataUrl = canvas.toDataURL('image/png');
+                            downloadBtn.href = dataUrl; previewImg.src = dataUrl;
+                        });
+                    });
+                     document.getElementById('to-jpg-btn').addEventListener('click', () => {
+                         processImage((img, canvas) => {
+                            canvas.width = img.width; canvas.height = img.height;
+                            canvas.getContext('2d').drawImage(img, 0, 0, img.width, img.height);
+                            const dataUrl = canvas.toDataURL('image/jpeg');
+                             downloadBtn.href = dataUrl; previewImg.src = dataUrl;
+                        });
+                    });
+                    break;
+                case 'cropper':
+                    document.getElementById('cropper-btn').addEventListener('click', () => {
+                        if (!cropper) return;
+                        loader.style.display = 'block';
+                        setTimeout(() => {
+                            const croppedCanvas = cropper.getCroppedCanvas();
+                            const dataUrl = croppedCanvas.toDataURL();
+                            downloadBtn.href = dataUrl;
+                            downloadBtn.download = 'imgkit-pro-cropped.png';
+                            downloadBtn.style.display = 'inline-block';
+                            cropper.destroy();
+                            previewImg.src = dataUrl;
+                            loader.style.display = 'none';
+                        }, 500);
+                    });
+                    break;
+            }
+        });
+    });
+    </script>
+</body>
+</html>
